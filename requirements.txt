@@ -1,0 +1,15 @@
+lap
+loguru
+norfair
+opencv-python
+scipy
+pyyaml
+easydict
+gdown
+pandas
+tabulate
+wheel
+torch
+torchvision
+Cython
+ultralytics
